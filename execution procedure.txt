@@ -1,0 +1,22 @@
+C:\Users\ponag>cd C:\Users\ponag\Downloads\fl_project
+
+C:\Users\ponag\Downloads\fl_project>pip install flwr torch opacus pandas numpy
+
+C:\Users\ponag\Downloads\fl_project>pip install ray
+
+C:\Users\ponag\Downloads\fl_project>pip install -U "flwr[simulation]"
+
+C:\Users\ponag\Downloads\fl_project>pip install "ray[default]"
+
+C:\Users\ponag\Downloads\fl_project>pip install -U "flwr[simulation]" torch opacus pandas numpy
+
+C:\Users\ponag\Downloads\fl_project>pip install matplotlib
+
+C:\Users\ponag\Downloads\fl_project>python main.py
+
+
+
+
+
+
+

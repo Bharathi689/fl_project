@@ -1,0 +1,98 @@
+Federated Learning Project – Execution Procedure
+🔹 Step 1: Download & Extract Project
+
+
+Download the ZIP file
+
+
+Extract it to a folder (e.g., fl_project)
+
+
+Open the folder in terminal
+
+
+
+🔹 Step 2: Verify Project Structure
+Ensure the following files exist:
+main.pyclient.pystrategy.pymodels/    cnn_lstm.pydata/    partition.py    TON_IoT.csv
+
+🔹 Step 3: Install Required Libraries
+Open terminal in project folder and run:
+pip install -U "flwr[simulation]" torch opacus pandas numpy matplotlib
+
+🔹 Step 4: Check Python Version
+Make sure Python is installed:
+python --version
+👉 Recommended: Python 3.8 – 3.11
+
+🔹 Step 5: Run the Project
+python main.py
+
+🔹 Step 6: Observe Output
+You will see:
+Loading dataset...Partitioning dataset...Starting simulation...Round 1Round 2...
+Also:
+
+
+✔ Clients training locally
+
+
+✔ Federated aggregation happening
+
+
+✔ Privacy (ε value) printed
+
+
+
+🔹 Step 7: Graphical Output
+After execution completes:
+
+
+📈 Accuracy vs Rounds graph will appear
+
+
+
+🔹 Step 8: Stop Execution (if needed)
+Press:
+Ctrl + C
+
+⚠️ Troubleshooting
+❌ Error: Ray not found
+pip install -U "flwr[simulation]"
+
+❌ Error: Indentation
+👉 Fix spacing (use only 4 spaces)
+
+❌ Error: Opacus LSTM
+👉 Already fixed by using CNN model
+
+❌ Simulation crash
+👉 Reduce clients:
+num_clients=3
+
+🎯 Execution Flow (Conceptual)
+Load Data   ↓Partition Data (clients)   ↓Initialize Model   ↓Start Federated Learning   ↓Clients Train Locally   ↓Server Aggregates (FedProx)   ↓Repeat for Rounds   ↓Generate Results + Graph
+
+📄 Ready-to-Write (for your Record)
+You can copy this:
+
+“The project was executed by setting up a federated learning simulation using Flower. The dataset was partitioned among multiple clients using a non-IID distribution. Each client trained a local model using PyTorch with differential privacy enabled via Opacus. The server aggregated model updates using the FedProx strategy over multiple communication rounds. The performance was evaluated and visualized using accuracy graphs.”
+
+
+🚀 If you want next
+I can give you:
+
+
+📊 Results + graph images for report
+
+
+📄 Viva questions & answers
+
+
+📘 Full project documentation (40 pages ready)
+
+
+🎤 PPT slides
+
+
+Just tell 👍
